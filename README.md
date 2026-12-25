@@ -39,6 +39,7 @@ Slipway installs APK, XAPK, APKS, APKM and ZIP files with a safety report first:
 - **Batch uninstall:** Tick several apps and remove them one after another.
 - **Back up an app:** Save any installed app as an .apk, or a complete .apks bundle for split apps.
 - **History, lock and themes:** Every install recorded with the reason, saved as PDF or CSV; app lock; Graphite, black, wallpaper and light themes.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 > **Please read before you download:** Installing copies of apps you have no right to use can break copyright law. [What the law says](https://torusapps.com/law/#slipway).
 
